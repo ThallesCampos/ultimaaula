@@ -1,0 +1,58 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(119, 119, 255);
+    text-align: justify;
+    color: aliceblue;
+}
+
+.bemvindo{
+    background-color: rgb(119, 119, 255);
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.bemvindo h1{
+    color: aliceblue;
+    padding: 12px;
+    text-shadow: black 2px 2px;
+}
+
+.bemvindo a button{
+    padding: 8px 18px;
+    border: none; /* remover borda */
+    border-radius: 8px; /* arredondar borda */
+    background-color: rgb(255, 196, 0); /* cor de fundo */
+    color: aliceblue; /* mudar cor de texto */
+}
+
+.main .img img{
+    max-width: 400px;
+    border-radius: 12px;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.main .text{
+    padding: 36px;
+}
+
+.secundaria{
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+    align-items: center;
+}
